@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find small live shows in Toronto. Browse by genre and see the time, venue and price.">
+  <meta name="theme-color" content="#16141b">
+  <title>Side Stage | Toronto Live Music</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&amp;family=Inter:wght@400;600&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell bar">
+      <a class="wordmark" href="." id="home-link">Side Stage</a>
+      <span class="mono location">Toronto, ON</span>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="shell browse" id="browse">
+      <section class="hero" aria-labelledby="site-title">
+        <div class="intro">
+          <p class="mono edition" id="edition">Toronto</p>
+          <h1 id="site-title">Find your next<br>live show.</h1>
+          <p>Small venues, local bands, and late nights.</p>
+        </div>
+        <aside class="feature" id="feature" aria-label="Featured show" hidden></aside>
+      </section>
+
+      <section class="listings" aria-labelledby="shows-title">
+        <div class="list-heading">
+          <h2 id="shows-title" tabindex="-1">This weekend</h2>
+          <p class="mono count" id="count" aria-live="polite"></p>
+        </div>
+        <div id="filters" class="filters" role="group" aria-label="Filter by genre" hidden></div>
+        <p id="connection" class="connection" role="status"></p>
+        <div id="results"></div>
+      </section>
+    </div>
+
+    <section id="detail" class="shell detail" aria-labelledby="detail-title" hidden></section>
+    <noscript><p class="shell connection">Turn on JavaScript to see the show list.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell bar">
+      <span class="wordmark">Side Stage</span>
+      <span class="mono">Toronto live music</span>
+    </div>
+  </footer>
+</body>
+</html>

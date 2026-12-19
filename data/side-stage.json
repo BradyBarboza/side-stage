@@ -1,0 +1,83 @@
+{
+  "guide": {
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-17",
+    "featuredId": "after-hours",
+    "genres": ["Indie", "Electronic", "Jazz", "Punk", "Rap"],
+    "shows": {
+      "soft-static": {
+        "title": "Soft Static",
+        "genre": "Indie",
+        "date": "2027-01-15",
+        "time": "20:00",
+        "venue": "The Garrison",
+        "area": "Dundas West",
+        "price": 18,
+        "age": "19+",
+        "description": "Soft Static plays a late set with two local openers. Expect fuzzy guitars and a few quieter songs in between.",
+        "poster": {"tone": "rose", "lines": ["Soft", "Static"]}
+      },
+      "after-hours": {
+        "title": "After Hours with the West End Drum Machine Club",
+        "featureTitle": "After Hours",
+        "genre": "Electronic",
+        "date": "2027-01-15",
+        "time": "22:00",
+        "venue": "Standard Time",
+        "area": "Geary Ave",
+        "price": 24,
+        "status": "Few left",
+        "age": "19+",
+        "description": "A late-night set built on drum machines, synths and live loops. The room opens at 10.",
+        "poster": {"tone": "lilac", "lines": ["After", "Hours"]}
+      },
+      "blue-room-trio": {
+        "title": "Blue Room Trio",
+        "genre": "Jazz",
+        "date": "2027-01-16",
+        "time": "19:30",
+        "venue": "The Rex",
+        "area": "Queen West",
+        "price": 12,
+        "age": "All ages",
+        "description": "Three players, two short sets. Grab a seat early if you want to sit near the band.",
+        "poster": {"tone": "blue", "lines": ["Blue", "Room"]}
+      },
+      "tape-deck": {
+        "title": "Tape Deck",
+        "genre": "Punk",
+        "date": "2027-01-16",
+        "time": "21:00",
+        "venue": "Sneaky Dee’s",
+        "area": "College St",
+        "price": 15,
+        "status": "Sold out",
+        "age": "19+",
+        "description": "A loud three-band bill upstairs."
+      },
+      "window-seat": {
+        "title": "Window Seat",
+        "genre": "Indie",
+        "date": "2027-01-17",
+        "time": "18:00",
+        "venue": "The Baby G",
+        "area": "Dundas West",
+        "price": 0,
+        "age": "All ages",
+        "description": "An early all-ages set with a stripped-down lineup.",
+        "poster": {"tone": "yellow", "lines": ["Window", "Seat"]}
+      },
+      "low-end-theory": {
+        "title": "Low End Theory",
+        "genre": "Electronic",
+        "date": "2027-01-17",
+        "time": "20:00",
+        "venue": "Bambi’s",
+        "area": "Dundas West",
+        "age": "19+",
+        "description": "A Sunday set with warm bass and broken beats.",
+        "poster": {"tone": "green", "lines": ["Low", "End"]}
+      }
+    }
+  }
+}
